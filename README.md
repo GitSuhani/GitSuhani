@@ -4,6 +4,5 @@ SUHANI this side!
 Currently Learning: C Programming , Java , Git/GitHub.
 Tech Stack: Languages (C, Python) | Tools (VS Code, Git, GitHub, LeetCode).
 Contact: suhani.k2905@gmail.com
-Location: Bhubhneshwar,India
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GitSuhani&show_icons=true&theme=tokyonight&hide_border=true)
